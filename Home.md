@@ -4,11 +4,11 @@ The _shield_ part of the name is kept for historical reasons. While support for 
 
 **Table of contents**
 
-*Introduction
+* Introduction
 
-*USB Core
+* USB Core
 
-*USB Device Driver
+* USB Device Driver
 
 
 
