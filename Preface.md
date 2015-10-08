@@ -6,6 +6,8 @@ The _shield_ part of the name is kept for historical reasons. While support for 
 
 * Introduction
 
+* Hardware abstraction
+
 * USB Core
 
 * USB Device Driver
