@@ -16,7 +16,7 @@ In UHS3, enumeration is performed by USB Core component. Since different devices
  
 **Base device driver class**
 
-The `UHS_USBInterface` class in UHS_usbhost.h file provides common functions
+The `UHS_USBInterface` class in UHS_usbhost.h file provides common interface to device drivers. Every new device must inherit from it. 
 
 **Coding a device driver**
 
