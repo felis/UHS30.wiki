@@ -41,15 +41,14 @@ The members are described here.
                 pUsb->DeviceDefaults(bNumEP, this);
         };
 
-        /**
-         * Checks if this interface is supported.
-         *
-         * @param ei
-         * @return true if the interface is supported
-         */
         virtual bool OKtoEnumerate(ENUMERATION_INFO *ei) {
                 return false;
         };
+
+    This function is called by the USB core after device descriptor is retrieved, signalling back whether a 
+     particular device is supported.
+
+
 
         /**
          * Configures any needed endpoint information for an interface.
