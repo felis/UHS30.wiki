@@ -34,12 +34,14 @@ The members are described here.
         volatile bool bPollEnable; // poll enable flag, operating status
         volatile uint32_t qNextPollTime; // next poll time
 
-        /**
-         * Resets interface driver to unused state
-         */
         virtual void DriverDefaults(void) {
                 pUsb->DeviceDefaults(bNumEP, this);
         };
+
+  Reset driver data structures to initial state
+   
+
+
 
         virtual bool OKtoEnumerate(ENUMERATION_INFO *ei) {
                 return false;
@@ -47,8 +49,6 @@ The members are described here.
 
     This function is called by the USB core after device descriptor is retrieved, signalling back whether a 
      particular device is supported.
-
-
 
         /**
          * Configures any needed endpoint information for an interface.
