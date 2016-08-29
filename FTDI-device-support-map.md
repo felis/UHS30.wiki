@@ -13,10 +13,7 @@ FT2232C bcdDevice 0x0500
 ***
 `````
 FT232R bcdDevice 0x0600
-`````
-***
-`````
-FT232RL tested. No quirks.
+  FT232RL tested. No quirks.
 `````
 ***
 `````
