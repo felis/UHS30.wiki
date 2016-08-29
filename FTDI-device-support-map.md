@@ -1,6 +1,7 @@
 `````
 FT232AM bcdDevice 0x0200
-  FT8U232AM tested, has read pipe quirk. Assumes all FT232AM has this quirk. Please verify.
+  FT8U232AM tested, has read pipe quirk. 
+    Assumes all FT232AM has this quirk. Please verify.
 `````
 ***
 `````
