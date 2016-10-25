@@ -4,7 +4,7 @@ You will need a Linux box or MacOS, Windows isn't going to work because it is to
 
 Use what ever Linux distro you want, Ubuntu 16.04LTS was in this case.
 
-Install Arduino on Linux and configure it for all available boards.
+[Install Arduino IDE](https://github.com/felis/UHS30/wiki/Installing-Arduino,-the-proper-way.) on Linux and configure it for all available boards.
 
 Install Netbeans & configure for arduino.
 
