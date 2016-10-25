@@ -1,4 +1,4 @@
-There are a number of sections to this, skip as appropriate.
+There are a number of sections to this.
 
 You will need a Linux box or MacOS, Windows isn't going to work because it is too lacking.
 
