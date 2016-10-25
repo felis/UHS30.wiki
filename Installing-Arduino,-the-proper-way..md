@@ -8,6 +8,9 @@ Type or copy and paste the following single line into a shell terminal, change f
 
 ```
 (sudo mkdir -p /opt && cd ~/Downloads && tar -xvf arduino-1.6.12.tar.xz && sudo mv arduino-1.6.12 /opt) && (cd /opt && sudo ln -s arduino-1.6.12 Arduino && cd Arduino && sh ./install.sh)
+
+#and if you are doing this the first time...
+sudo usermod -aG dialout YOUR_LOGIN_NAME
 ```
 
 Click the icon that appears on your desktop and configure for the supported boards. if you are supporting a new board, of course, install that too.
