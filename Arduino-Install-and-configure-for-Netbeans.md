@@ -22,7 +22,7 @@ Download the [Netbeans IDE with C/C++](https://netbeans.org/downloads/) and inst
 
 Import Netbeans settings file nbsettings.zip:
 
-- Tools-->Preferences Select C/C++
+- Tools-->Options, Select C/C++ tab
 - At the bottom left click Import button, Browse to ```~/NetBeansProjects/UHS30/```
 - Select nbsettings.zip, click OK.
 
