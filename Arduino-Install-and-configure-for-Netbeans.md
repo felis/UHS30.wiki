@@ -16,7 +16,7 @@ mkdir -p ~/Arduino/libraries && (cd ~/Arduino/libraries && ln -s ~/NetBeansProje
 ```
 install [Arduino_Make](https://github.com/xxxajk/Arduino_Make)
 ```
-mkdir -p ~/Arduino/hardware && (cd ~/Arduino/libraries && git clone git@github.com:xxxajk/Arduino_Make.git)
+mkdir -p ~/Arduino/hardware && (cd ~/Arduino && git clone git@github.com:xxxajk/Arduino_Make.git)
 ```
 Download the [Netbeans IDE with C/C++](https://netbeans.org/downloads/) and install it.
 
