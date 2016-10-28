@@ -1,14 +1,14 @@
 Set up project tree by typing in the following:
 ```
-mkdir -p ~/NetbeansProjects/UHS30_MASTER
+mkdir -p ~/NetBeansProjects/UHS30_MASTER
 ```
 Clone the repository:
 ```
-(cd ~/NetbeansProjects/UHS30_MASTER && git clone --recursive git@github.com:felis/UHS30.git)
+(cd ~/NetBeansProjects/UHS30_MASTER && git clone --recursive git@github.com:felis/UHS30.git)
 ```
 Point to the master clone:
 ```
-(cd ~/NetbeansProjects && ln -s UHS30_MASTER/UHS30 UHS30)
+(cd ~/NetBeansProjects && ln -s UHS30_MASTER/UHS30 UHS30)
 ```
 Point to the libraries, so Arduino can see them.
 ```
@@ -20,7 +20,7 @@ mkdir -p ~/Arduino/hardware && (cd ~/Arduino/libraries && git clone git@github.c
 ```
 Download the [Netbeans IDE with C/C++](https://netbeans.org/downloads/) and install it.
 
-Import netbeans settings file nbsettings.zip:
+Import Netbeans settings file nbsettings.zip:
 
 - Tools-->Preferences Select C/C++
 - At the bottom left click Import button, Browse to ```~/NetBeansProjects/UHS30/```
@@ -31,7 +31,7 @@ Open the UHS30 project in ~/NetbeansProjects/UHS30_MASTER/UHS30 and make sure ev
 Once this is verified working, you can move on to making a clone of your repository, then attach to it instead of the master, so that you can push contributions.
 
 ```
-mkdir -p ~/NetbeansProjects/UHS30_FORK
+mkdir -p ~/NetBeansProjects/UHS30_FORK
 (cd ~/NetbeansProjects/UHS30_FORK && git clone --recursive git@github.com:<yourAccount>/UHS30.git)
 ```
 Flipping to your fork is easy to do:
