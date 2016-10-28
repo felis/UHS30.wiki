@@ -26,7 +26,7 @@ Import Netbeans settings file nbsettings.zip:
 - At the bottom left click Import button, Browse to ```~/NetBeansProjects/UHS30/```
 - Select nbsettings.zip, click OK.
 
-Open the UHS30 project in ~/NetbeansProjects/UHS30_MASTER/UHS30 and make sure everything looks OK. **Do not run make on the main Makefile**... It will end up doing a make for every single example. **Choose one example, and click on the Makefile in the example's directory with the right mouse button instead.**
+Open the UHS30 project in ~/NetbeansProjects/UHS30 and make sure everything looks OK. **Do not run make on the main Makefile**... It will end up doing a make for every single example. **Choose one example, and click on the Makefile in the example's directory with the right mouse button instead.**
 
 Once this is verified working, you can move on to making a clone of your repository, then attach to it instead of the master, so that you can push contributions.
 
