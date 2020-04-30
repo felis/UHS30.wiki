@@ -12,7 +12,7 @@ Point to the master clone:
 ```
 Point to the libraries, so Arduino can see them.
 ```
-mkdir -p ~/Arduino/libraries && (cd ~/Arduino/libraries && ln -s ~/NetBeansProjects/UHS30/libraries/UHS_host UHS_host && ln -s ~/NetBeansProjects/UHS30/libraries/dyn_SWI dyn_SWI && ln -s ~/NetBeansProjects/UHS30/libraries/UHS_FS UHS_FS && ln -s ~/NetBeansProjects/UHS30/libraries/RTClib RTClib )
+mkdir -p ~/Arduino/libraries && (cd ~/Arduino/libraries && ln -s ~/NetBeansProjects/UHS30/libraries/UHS_host UHS_host && ln -s ~/NetBeansProjects/UHS30/libraries/dyn_SWI dyn_SWI && ln -s ~/NetBeansProjects/UHS30/libraries/UHS_FS UHS_FS && ln -s ~/NetBeansProjects/UHS30/libraries/RTClib RTClib && ln -s ~/NetBeansProjects/UHS30/libraries/UHS_ByteBuffer UHS_ByteBuffer )
 ```
 install [Arduino_Make](https://github.com/xxxajk/Arduino_Make)
 ```
