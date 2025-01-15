@@ -18,4 +18,4 @@ Type or copy and paste the following single line into a shell terminal:
 
 Click the icon that appears on your desktop and configure for the supported boards. if you are supporting a new board, of course, install that too.
 
-## IMPORTANT! install/downgrade the AVR package to 1.8.3 if you have problems. 
+**IMPORTANT! install/downgrade the AVR package to 1.8.3 if you have problems.** 
