@@ -13,7 +13,7 @@ Firefox, and other browsers will normally place the package in ~/Downloads.
 Type or copy and paste the following single line into a shell terminal:
 
 ```
-(sudo mkdir -p /opt && cd ~/Downloads && tar -xvf arduino-1.8.13.tar.xz && sudo mv arduino-1.8.13 /opt) && (cd /opt && sudo ln -s arduino-1.8.13 Arduino && cd Arduino && sh ./install.sh)
+(sudo mkdir -p /opt && cd ~/Downloads && tar -xvf arduino-1.8.13.tar.xz && sudo mv arduino-1.8.13 /opt) && (cd /opt && sudo ln -s arduino-1.8.13 Arduino && cd Arduino && sudo sh ./install.sh)
 ```
 
 Click the icon that appears on your desktop and configure for the supported boards. if you are supporting a new board, of course, install that too.
